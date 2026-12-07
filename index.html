@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>The Wedding of Haafidz &amp; Nabilah</title>
+  <meta name="description" content="Kepada Yth. Bapak/Ibu/Saudara/i. Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di hari bahagia kami pada Jumat, 25 Desember 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Wedding of Haafidz &amp; Nabilah">
+  <meta property="og:description" content="Kepada Yth. Bapak/Ibu/Saudara/i. Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di hari bahagia kami pada Jumat, 25 Desember 2026.">
+  <meta property="og:url" content="https://queenvitation.com/haafidz-nabilah/?to=iber">
+  <meta property="og:site_name" content="queenvitation.com">
+  <meta property="og:image" content="https://admin.queenvitation.com/api/media/invitations/5/6HaPaljIXki6sUlE2Oz4.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4a6b82">
+  <link rel="icon" href="../favicon.png?v=2" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- Desktop Ambient Backdrop -->
+<div class="desktop-backdrop" aria-hidden="true">
+  <div class="desktop-backdrop-img" data-bg="coverPhoto"></div>
+</div>
+
+<!-- ================= COVER OVERLAY ================= -->
+<section id="cover" class="cover">
+  <div class="cover-frame">
+    <div class="cover-bg" data-bg="coverPhoto"></div>
+    <div class="cover-scrim"></div>
+    <div class="cover-content">
+      <p class="cover-kicker">The Wedding of</p>
+      <h1 class="cover-names"><span data-bind="groom.nickname">Haafidz</span> <em>&amp;</em> <span data-bind="bride.nickname">Nabilah</span></h1>
+      <p class="cover-date" data-date-dots>25 . 12 . 2026</p>
+      <div class="guest-card">
+        <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+        <h2 class="guest-name" data-guest>Bapak/Ibu/Saudara/i</h2>
+        <small>Mohon maaf bila ada kesalahan penulisan nama/gelar</small>
+      </div>
+      <button id="open-btn" class="btn btn-cover" type="button">
+        <i class="bi bi-envelope-open-heart"></i> Buka Undangan
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAIN APP SHELL ================= -->
+<main class="app-shell">
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <p class="kicker reveal">The Wedding of</p>
+    <div class="hero-arch reveal">
+      <div class="hero-arch-img" data-bg="heroPhoto"></div>
+    </div>
+    <h1 class="hero-names reveal"><span data-bind="groom.nickname">Haafidz</span> <em>&amp;</em> <span data-bind="bride.nickname">Nabilah</span></h1>
+    <div class="divider reveal"><span></span></div>
+    <p class="hero-date reveal" data-date-full>Jumat, 25 Desember 2026</p>
+
+    <div id="countdown" class="countdown reveal">
+      <div class="cd-box"><b data-cd="days">00</b><span>Hari</span></div>
+      <div class="cd-box"><b data-cd="hours">00</b><span>Jam</span></div>
+      <div class="cd-box"><b data-cd="minutes">00</b><span>Menit</span></div>
+      <div class="cd-box"><b data-cd="seconds">00</b><span>Detik</span></div>
+    </div>
+
+    <a id="save-date" class="btn btn-sm reveal" target="_blank" rel="noopener">
+      <i class="bi bi-calendar-heart"></i> Simpan Tanggal
+    </a>
+  </section>
+
+  <!-- QUOTE -->
+  <section id="quote" class="section alt">
+    <div class="quote-card reveal">
+      <div class="quote-icon"><i class="bi bi-quote"></i></div>
+      <p class="quote-arabic" data-bind="quote.arabic" hidden></p>
+      <p class="quote-text" data-bind="quote.text"></p>
+      <p class="quote-src" data-bind="quote.source"></p>
+    </div>
+  </section>
+
+  <!-- COUPLE -->
+  <section id="couple" class="section">
+    <div class="sec-head reveal">
+      <p class="kicker">Mempelai</p>
+      <h2 class="sec-title">Dengan <em>Bahagia</em></h2>
+      <div class="divider"><span></span></div>
+    </div>
+
+    <div class="couple-intro reveal">
+      <p class="greeting-text" data-bind="greeting"></p>
+      <p class="lead-text" data-bind="intro"></p>
+    </div>
+
+    <div class="person-card reveal">
+      <div class="person-photo" data-bg="groom.photo"></div>
+      <span class="person-role">Mempelai Pria</span>
+      <h3 class="person-nick" data-bind="groom.nickname"></h3>
+      <h4 class="person-fullname" data-bind="groom.fullname"></h4>
+      <p class="person-parents" data-bind="groom.parents"></p>
+      <a class="ig-pill" data-ig="groom.instagram" target="_blank" rel="noopener">
+        <i class="bi bi-instagram"></i> <span class="ig-text"></span>
+      </a>
+    </div>
+
+    <div class="couple-amp reveal" aria-hidden="true">&amp;</div>
+
+    <div class="person-card reveal">
+      <div class="person-photo" data-bg="bride.photo"></div>
+      <span class="person-role">Mempelai Wanita</span>
+      <h3 class="person-nick" data-bind="bride.nickname"></h3>
+      <h4 class="person-fullname" data-bind="bride.fullname"></h4>
+      <p class="person-parents" data-bind="bride.parents"></p>
+      <a class="ig-pill" data-ig="bride.instagram" target="_blank" rel="noopener">
+        <i class="bi bi-instagram"></i> <span class="ig-text"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="event" class="section alt">
+    <div class="sec-head reveal">
+      <p class="kicker">Save The Date</p>
+      <h2 class="sec-title">Waktu &amp; <em>Tempat</em></h2>
+      <div class="divider"><span></span></div>
+    </div>
+
+    <div id="event-list" class="event-list"></div>
+
+    <div class="map-wrapper reveal">
+      <div id="map-tabs" class="map-tabs"></div>
+      <div class="map-box">
+        <iframe id="map-frame" title="Peta Lokasi Acara" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <div class="sec-head reveal">
+      <p class="kicker">Gallery</p>
+      <h2 class="sec-title">Momen <em>Bahagia</em></h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div id="gallery-grid" class="gallery-grid"></div>
+  </section>
+
+  <!-- WEDDING GIFT -->
+  <section id="gift" class="section alt">
+    <div class="sec-head reveal">
+      <p class="kicker">Wedding Gift</p>
+      <h2 class="sec-title">Tanda <em>Kasih</em></h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <p class="gift-intro reveal">Doa restu Anda adalah karunia yang sangat berarti bagi kami. Namun jika memberi adalah ungkapan tanda kasih, Anda dapat mengirimkannya secara cashless.</p>
+    <div style="text-align:center;" class="reveal">
+      <button id="gift-toggle" type="button" class="btn">
+        <i class="bi bi-gift"></i> Kirim Hadiah
+      </button>
+    </div>
+    <div id="gift-list" class="gift-list"></div>
+  </section>
+
+  <!-- RSVP & WISHES -->
+  <section id="wishes" class="section">
+    <div class="sec-head reveal">
+      <p class="kicker">RSVP &amp; Wishes</p>
+      <h2 class="sec-title">Ucapan &amp; <em>Doa</em></h2>
+      <div class="divider"><span></span></div>
+    </div>
+
+    <div class="rsvp-stats reveal">
+      <div class="stat-pill"><b data-count="hadir">0</b><span>Hadir</span></div>
+      <div class="stat-pill"><b data-count="tidak">0</b><span>Tidak Hadir</span></div>
+      <div class="stat-pill"><b data-count="ragu">0</b><span>Masih Ragu</span></div>
+    </div>
+    <p class="stats-total reveal"><span data-count-total>0</span> ucapan telah diterima</p>
+
+    <form id="wish-form" class="wish-form reveal" autocomplete="off">
+      <label class="field">
+        <span class="field-label">Nama</span>
+        <input class="input-ctrl" name="name" type="text" placeholder="Nama Anda" maxlength="60" required>
+      </label>
+
+      <div class="field">
+        <span class="field-label">Kehadiran</span>
+        <div class="radio-pills">
+          <label><input type="radio" name="attendance" value="hadir" checked><span>Hadir</span></label>
+          <label><input type="radio" name="attendance" value="tidak"><span>Tidak Hadir</span></label>
+          <label><input type="radio" name="attendance" value="ragu"><span>Masih Ragu</span></label>
+        </div>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Jumlah Tamu</span>
+        <select class="input-ctrl" name="guests" aria-label="Jumlah tamu">
+          <option value="1">1 Orang</option>
+          <option value="2">2 Orang</option>
+          <option value="3">3 Orang</option>
+          <option value="4">4 Orang</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Ucapan &amp; Doa</span>
+        <textarea class="input-ctrl" name="message" rows="4" placeholder="Tulis ucapan & doa terbaik..." maxlength="500" required></textarea>
+      </label>
+
+      <button id="wish-submit" type="submit" class="btn btn-block">
+        <i class="bi bi-send"></i> Kirim Ucapan
+      </button>
+    </form>
+
+    <div id="wish-list" class="wish-list"></div>
+    <div style="text-align:center; margin-top:16px;">
+      <button id="wish-more" type="button" class="btn btn-sm btn-outline" hidden>Lihat ucapan lainnya</button>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section id="closing" class="closing">
+    <div class="closing-bg" data-bg="closingPhoto"></div>
+    <div class="closing-scrim"></div>
+    <div class="closing-inner">
+      <p class="kicker reveal" style="color:#e4ceb0;">Terima Kasih</p>
+      <p class="closing-text reveal" data-bind="closing"></p>
+      <p class="closing-greeting reveal" data-bind="closingGreeting"></p>
+      <h2 class="closing-names reveal"><span data-bind="groom.nickname">Haafidz</span> <em>&amp;</em> <span data-bind="bride.nickname">Nabilah</span></h2>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="f-mono" data-bind="monogram">H &amp; N</span>
+  </footer>
+
+</main>
+
+<!-- FLOATING BOTTOM DOCK -->
+<div class="dock">
+  <nav class="nav-bar" aria-label="Navigasi Undangan">
+    <a class="nav-link active" href="#home"    aria-label="Beranda"><i class="bi bi-house-heart"></i></a>
+    <a class="nav-link"        href="#couple"  aria-label="Mempelai"><i class="bi bi-people"></i></a>
+    <a class="nav-link"        href="#event"   aria-label="Acara"><i class="bi bi-calendar2-heart"></i></a>
+    <a class="nav-link"        href="#gallery" aria-label="Galeri"><i class="bi bi-images"></i></a>
+    <a class="nav-link"        href="#gift"    aria-label="Hadiah"><i class="bi bi-gift"></i></a>
+    <a class="nav-link"        href="#wishes"  aria-label="Ucapan"><i class="bi bi-chat-heart"></i></a>
+  </nav>
+  <button id="music-btn" class="music-btn" type="button" aria-label="Putar atau hentikan musik">
+    <i class="bi bi-disc"></i>
+  </button>
+</div>
+
+<!-- GALLERY LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto">
+  <button id="lb-close" class="lb-btn lb-close" type="button" aria-label="Tutup"><i class="bi bi-x-lg"></i></button>
+  <button id="lb-prev"  class="lb-btn lb-prev"  type="button" aria-label="Foto sebelumnya"><i class="bi bi-chevron-left"></i></button>
+  <img id="lb-img" class="lightbox-img" src="" alt="Foto Galeri Mempelai">
+  <button id="lb-next"  class="lb-btn lb-next"  type="button" aria-label="Foto berikutnya"><i class="bi bi-chevron-right"></i></button>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- AUDIO -->
+<audio id="bgm" loop preload="metadata"></audio>
+
+<!-- DATA — harus dimuat sebelum app.js -->
+<script src="js/data.js"></script>
+<!-- ENGINE -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
