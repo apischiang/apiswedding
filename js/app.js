@@ -267,7 +267,17 @@
     });
   }
 
-  giftToggle?.addEventListener("click", () => giftList.classList.toggle("collapsed"));
+  giftToggle?.addEventListener("click", () => {
+    const isOpen = !giftList.classList.toggle("collapsed");
+    if (giftToggle) {
+      giftToggle.innerHTML = isOpen
+        ? '<i class="bi bi-gift"></i> Sembunyikan'
+        : '<i class="bi bi-gift"></i> Kirim Hadiah';
+    }
+  });
+
+  // Mulai dalam keadaan tersembunyi
+  giftList?.classList.add("collapsed");
 
   /* ─── 8. AUDIO & BUKA UNDANGAN ─────────────────────────────── */
   const bgm      = document.getElementById("bgm");
